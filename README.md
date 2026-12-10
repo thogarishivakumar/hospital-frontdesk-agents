@@ -34,8 +34,8 @@ MCP Python SDK (`mcp==2.3.0`). Runs on Python 3.10+.
 
 ## Why this exists
 
-I built a Telugu hospital appointment voice agent earlier: one agent, a set of
-plain Python functions, Google Sheets as the booking store. It works, and the
+I built a [Telugu hospital appointment voice agent](https://github.com/thogarishivakumar/telugu-hospital-voice-agent) earlier: one
+agent, a set of plain Python functions, Google Sheets as the booking store. It works, and the
 whole thing sits in one file, which is fine until a second channel needs the
 same booking logic or a second agent needs to reuse it.
 
@@ -201,5 +201,12 @@ frontdesk/
   inspect_mcp.py python -m frontdesk.inspect_mcp
 tests/
 ```
+
+## Related
+
+- [telugu-hospital-voice-agent](https://github.com/thogarishivakumar/telugu-hospital-voice-agent): the voice front door. One agent, plain
+  function tools, Google Sheets as the booking store.
+- [hospital-referral-a2a](https://github.com/thogarishivakumar/hospital-referral-a2a): two hospital agents finding a specialist
+  slot across the A2A protocol, with no shared database.
 
 All patient data in this repository is invented.
